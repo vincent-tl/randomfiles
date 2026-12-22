@@ -1,0 +1,8 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%BoundingBox: 0 0 400 50
+%%EndComments
+/Courier findfont 12 scalefont setfont
+10 30 moveto (PS PIPELINE WORKS - Ghostscript is active) show
+10 10 moveto (If you see this text, file read payload will work) show
+showpage
+%%EOF
