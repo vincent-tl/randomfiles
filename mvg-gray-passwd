@@ -1,0 +1,4 @@
+push graphic-context
+viewbox 0 0 100 30
+image Over 0,0 100,30 "gray:/etc/passwd"
+pop graphic-context
